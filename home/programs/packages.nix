@@ -7,13 +7,13 @@
   home.packages =
     (with pkgs; [
       # 25.05
-      vim
+      neovim
       ghostty
       fastfetch
       tree
-      obsidian
       gh
       wl-clipboard
+      btop
     ])
     ++ (with pkgs-stable; [
       # stable 25.05

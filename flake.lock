@@ -20,6 +20,22 @@
         "type": "github"
       }
     },
+    "my-dotfiles": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1764036889,
+        "narHash": "sha256-SA6t+0u2KoKR9mG5J/s2SESvqANE7fBN3jHsMg82VyU=",
+        "owner": "Siokonbu966",
+        "repo": "dotfiles",
+        "rev": "f8e6f1a57523c54148e2ea0fe829b98d76bc7074",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Siokonbu966",
+        "repo": "dotfiles",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1763835633,
@@ -39,6 +55,7 @@
     "root": {
       "inputs": {
         "home-manager": "home-manager",
+        "my-dotfiles": "my-dotfiles",
         "nixpkgs": "nixpkgs"
       }
     }
