@@ -7,7 +7,7 @@
   home.packages =
     (with pkgs; [
       # 25.05
-      nvim
+      vim
       ghostty
       fastfetch
       tree
