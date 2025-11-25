@@ -1,11 +1,6 @@
 { config, pkgs, ... }:
 
 {
-  # Flake
-  nix.settings = {
-    extra-experimental-features = [ "nix-command" "flakes" ];
-  };
-
   # Install firefox.
   programs.firefox.enable = true;
 
@@ -16,5 +11,6 @@
   environment.systemPackages = with pkgs; [
     vim
     wget
+    git
   ];
 }
