@@ -4,6 +4,7 @@
   pkgs-xr,
   ...
 }: {
+  fonts.fontconfig.enable = true;
   home.packages =
     (with pkgs; [
       # 25.05
@@ -14,6 +15,8 @@
       gh
       wl-clipboard
       btop
+      tmux
+      nerd-fonts._3270
     ])
     ++ (with pkgs-stable; [
       # stable 25.05
