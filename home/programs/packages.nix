@@ -17,6 +17,7 @@
       btop
       tmux
       nerd-fonts._3270
+      kitty
     ])
     ++ (with pkgs-stable; [
       # stable 25.05

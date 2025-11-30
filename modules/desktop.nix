@@ -20,4 +20,9 @@
     alsa.support32Bit = true;
     pulse.enable = true;
   };
+
+  hardware.graphics = {
+    enable = true;
+    enable32Bit = true;
+  };
 }
